@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, Мама!</title>
+    <!-- Подключаем милый шрифт от Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Экран приветствия (Кнопка старта) -->
+    <div id="start-screen">
+        <div class="card">
+            <h1>Для самой лучшей мамы...</h1>
+            <p>Нажми на кнопку, чтобы открыть подарок ✨</p>
+            <button id="open-btn">Открыть 💖</button>
+        </div>
+    </div>
+
+    <!-- Основной контент (Скрыт по умолчанию) -->
+    <div id="main-content" class="hidden">
+        <div class="container">
+            <div class="anime-card">
+                <h1 class="title">С 8 Марта, Мама!</h1>
+                
+                <!-- Твоя гифка -->
+                <div class="gif-container">
+                    <img src="1.gif" alt="Поздравление" class="main-gif">
+                </div>
+
+                <div class="message-box">
+                    <p id="typing-text"></p>
+                </div>
+
+                <div class="signature">
+                    <p>С любовью, твой сын <strong>Дима</strong> 🌸</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Канвас для анимации сакуры -->
+    <canvas id="sakura-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
